@@ -1,0 +1,409 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('../assets/hero-car.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.logo {
+  width: 400px;
+  max-width: 90%;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  background-color: #de2101;
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #a31900;
+}
+
+/* About section */
+.about-section {
+  background-color: #000;
+  color: #ccc;
+  padding: 4rem 2rem;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  color: #ff3333; /* metallic red vibe */
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.about-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-text li {
+  margin-bottom: 0.5rem;
+  color: #eee;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 20px rgba(255, 51, 51, 0.3);
+}
+
+/* Responsive Layout */
+@media (min-width: 768px) {
+  .about-container {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+  }
+}
+
+/* Services section */
+.services-section {
+  padding: 40px 20px;
+  background-color: #121212; /* Dark background for services section */
+  text-align: center;
+  color: #ccc; /* Light text color for contrast */
+}
+
+.services-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ff3333; /* Metallic red color */
+}
+
+.services-section p {
+  margin-bottom: 30px;
+  color: #aaa; /* Slightly lighter color for body text */
+  font-size: 1.1rem;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: space-evenly; /* Ensures equal spacing between cards */
+  flex-wrap: wrap;
+  gap: 20px; /* Adds gap between the cards for better spacing */
+}
+
+.service-card {
+  flex: 1 1 30%; /* Allows the cards to grow, shrink, and take up 30% of the space */
+  min-width: 250px; /* Prevents cards from getting too small on smaller screens */
+  padding: 20px;
+  margin: 10px;
+  background-color: #1a1a1a; /* Dark card background */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px); /* Slight hover effect for interactivity */
+  box-shadow: 0 4px 12px rgba(255, 51, 51, 0.5); /* Highlight shadow effect on hover */
+}
+
+.service-card img {
+  max-width: 100px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #fff; /* White text for the card title */
+}
+
+.service-card p {
+  color: #bbb; /* Lighter gray text for the description */
+}
+
+.cta {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #f60;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #e55;
+}
+
+/* Location Section */
+.location-section {
+  padding: 2rem;
+  background-color: #000000;
+}
+
+.location-title {
+  text-align: center;
+  color: #ff3333;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.location-table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.location-cell {
+  display: table-cell;
+  vertical-align: top;
+  padding: 1rem;
+}
+
+.location-cell.info {
+  width: 40%;
+}
+
+.location-cell.map {
+  width: 60%;
+}
+
+.call-button {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #ff3333;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: #111;
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 2rem;
+  color: #ff3333;
+  margin-bottom: 1.5rem;
+}
+
+.contact-phone {
+  margin-bottom: 2rem;
+}
+
+.call-button {
+  background-color: #ff3333;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.call-button:hover {
+  background-color: #e60000;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 1rem;
+  border-radius: 5px;
+  border: none;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-form button {
+  background-color: #ff3333;
+  color: white;
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #e60000;
+}
+
+/* Footer Section */
+.site-footer {
+  background-color: #111;
+  color: #eee;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+.footer-logo h4 {
+  color: #ff3333;
+  margin-bottom: 0.5rem;
+}
+
+.footer-logo p {
+  margin: 0;
+  color: #ccc;
+}
+
+.footer-socials h5 {
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.social-icons a {
+  color: #ff3333;
+  font-size: 1.2rem;
+  margin-right: 1rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #333;
+  margin-top: 1rem;
+  color: #777;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .service-card {
+      flex: 1 1 100%; /* Makes each card take up the full width on smaller screens */
+      min-width: 100%; /* Ensures cards occupy the full width on smaller screens */
+  }
+
+  .location-table {
+    display: block;
+  }
+
+  .location-cell {
+    display: block;
+    width: 100%;
+  }
+
+  .location-cell.map iframe {
+    height: 300px;
+  }
+}
+
+/* Gallery Thumbnail Uniform Height Fix */
+.thumbnail-scroll {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px 0;
+}
+
+/* 1. Lock the wrapper container's height */
+.before-after-section .thumbnail {
+  height: 180px;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  overflow: hidden; /* Prevents the image from spilling out */
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/* 2. Force the actual image to match the container */
+.before-after-section .thumbnail img {
+  height: 100% !important; /* Forces image to match the 180px container */
+  max-height: 100% !important; /* Overrides any max-height in gallery.css */
+  width: auto !important; 
+  object-fit: cover;
+  display: block;
+}
+
+/* 3. The Hover Effect */
+.before-after-section .thumbnail:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(255, 51, 51, 0.5);
+}

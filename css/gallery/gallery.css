@@ -1,0 +1,106 @@
+/* Gallery - Thumbnails */
+.thumbnail-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    padding: 1rem;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+  }
+  
+  .thumbnail-scroll::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+  
+  .thumbnail {
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    width: 150px;
+    height: auto;
+  }
+  
+  .thumbnail img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid #ff3333;
+    transition: transform 0.3s ease;
+  }
+  
+  .thumbnail:hover img {
+    transform: scale(1.05);
+  }
+  
+  /* Modal Overlay */
+  .before-after-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .ba-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+  
+  .ba-modal.hidden {
+    display: none;
+  }
+  
+  /* Modal Content */
+  .ba-modal-content {
+    position: relative;
+    /* background-color: #fff; */
+    background-color: rgba(30, 30, 30, 0.85); /* translucent dark */
+    color: #f0f0f0;
+    padding: 1rem;
+    width: 90vw;
+    max-width: 960px;
+    max-height: 90vh;
+    overflow: hidden;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Close Button */
+  .ba-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    z-index: 10;
+  }
+  
+  /* Image Comparison Wrapper */
+  .twentytwenty-wrapper {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    overflow: hidden;
+  }
+  
+  .twentytwenty-wrapper img {
+    width: 100%;
+    height: auto;
+    max-height: 80vh; /* makes sure they don't overflow vertically */
+    object-fit: contain;
+  }
+  
