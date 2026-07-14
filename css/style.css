@@ -407,3 +407,47 @@ body, html {
   transform: translateY(-5px);
   box-shadow: 0 4px 12px rgba(255, 51, 51, 0.5);
 }
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .service-card {
+      flex: 1 1 100%; 
+      min-width: 100%; 
+  }
+
+  /* Force the location table wrapper to be full width */
+  .location-table {
+    display: block;
+    width: 100%;
+  }
+
+  /* Make cells block level and remove extra side padding so they stretch further */
+  .location-cell {
+    display: block;
+    width: 100% !important;
+    padding: 1rem 0; /* Keeps vertical spacing but maximizes horizontal width */
+  }
+
+  .location-cell.info {
+    width: 100% !important;
+  }
+
+  .location-cell.map {
+    width: 100% !important;
+  }
+
+  /* Force the "Call Us" button to stretch horizontally */
+  .location-cell.info .call-button {
+    display: block; /* Turns it into a full-width block element */
+    width: 100%; /* Forces it to fill the entire address box width */
+    text-align: center; /* Centers the text inside the newly stretched button */
+    box-sizing: border-box; /* Prevents padding from breaking the 100% width */
+  }
+
+  /* Force the map iframe to stretch to 100% width of the container */
+  .location-cell.map iframe {
+    width: 100% !important;
+    display: block;
+    height: 300px;
+  }
+}
